@@ -11,7 +11,7 @@
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-### 6. Google Maps API (2 days)
+### 6. Google Maps API
   * 
   * Adequate syling
   * Smooth, bug-free navigation
