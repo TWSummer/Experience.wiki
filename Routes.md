@@ -1,15 +1,15 @@
 ### Frontend Routes
 
-"/" - Auth Route. Will show info describing the site. Will allow users to signup or login
+* "/" - Auth Route. Will show info describing the site. Will allow users to signup or login
 
-"/home"
+* "/home"
 
-"/experiences"
+* "/experiences"
 
-"/experiences/:id"
+* "/experiences/:id"
 
-"/experiences/new"
+* "/experiences/new"
 
-"/user"
+* "/user"
 
-"/search"
+* "/search"
