@@ -8,6 +8,10 @@
 
 ### Monday
 
+  * Backend Facebook authentication (Theo)
+  * Completion of PostgreSQL setup and migrations to create tables (Patrick)
+  * Creation of API routes (Andrew)
+
 ### Tuesday
 
 ### Wednesday
