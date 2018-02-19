@@ -2,14 +2,12 @@
 
 * "/" - Auth Route. Will show info describing the site. Will allow users to signup or login
 
-* "/home"
+* "/home" - Will show a list of experiences that have been created (sorted by popularity). Will allow users to view some details on each activity in an experience and upvote or downvote the experience.
 
-* "/experiences"
+* "/experiences/:id" - A show page for experiences. Will display the title and a map of the experience and a list of each activity in the experience that can be clicked on for additional details.
 
-* "/experiences/:id"
+* "/experiences/new" - Will allow users to create new experiences (made up of multiple activities that they will also be able to create here).
 
-* "/experiences/new"
+* "/user" - A profile page for each user, which will show the experiences they have created, completed, and bookmarked.
 
-* "/user"
-
-* "/search"
+* "/search" - Will show a list of experiences (similar to /home), and will allow users to restrict by times, locations, or types of experiences.
