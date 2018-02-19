@@ -26,8 +26,20 @@
 
 ### Thursday
 
+  * Add remaining components to /experiences/new (Theo)
+  * Add remaining components to /home (Andrew)
+  * Add remaining components to /experiences/:id (Patrick)
+
 ### Friday
+
+  * Style /experiences/new
+  * Style /experiences/create
+  * Style /experiences/:id
 
 ### Saturday
 
+  * Catch up on overdue items or begin work on bonus features
+
 ### Sunday
+
+  * Catch up on overdue items or begin work on bonus features
