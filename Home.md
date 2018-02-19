@@ -1,4 +1,4 @@
-Welcome to the Xperience wiki!
+Welcome to the Xperience City wiki!
 
 * [MVP List](https://github.com/TWSummer/Experience/wiki/MVP-List)
 * [Database Schema](https://github.com/TWSummer/Experience/wiki/Database-Schema)
