@@ -10,3 +10,4 @@ Xperience City allows users to get that knowledgeable friend experience wherever
 * [Database Schema](https://github.com/TWSummer/Experience/wiki/Database-Schema)
 * [Routes](https://github.com/TWSummer/Experience/wiki/Routes)
 * [Wireframes](https://github.com/TWSummer/Experience/wiki/Wireframes)
+* [Project Timeline](https://github.com/TWSummer/Experience/wiki/Project-Timeline)
