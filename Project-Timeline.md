@@ -14,7 +14,15 @@
 
 ### Tuesday
 
+  * Frontend authentication (Theo)
+  * Begin work on /home (Andrew)
+  * Begin work on /experiences/:id (Patrick)
+
 ### Wednesday
+
+  * Connect Google Maps API to /experiences/new so that users can pick locations for activities (Theo)
+  * Connect AWS to /experiences/new so that users can upload images for custom activities (Andrew)
+  * Add API functionality to api/experiences CRUD (Patrick)
 
 ### Thursday
 
