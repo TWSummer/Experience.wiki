@@ -11,3 +11,13 @@
 * "/user" - A profile page for each user, which will show the experiences they have created, completed, and bookmarked.
 
 * "/search" - Will show a list of experiences (similar to /home), and will allow users to restrict by times, locations, or types of experiences.
+
+### Backend Routes
+
+* "/" - Will send page with empty div and JavaScript to render pages
+
+* "api/session" - Create and destroy methods for users to login and logout
+
+* "api/users" - Create and update methods for users to create an account and update their profile
+
+* "api/experiences" - CRUD methods for experiences
