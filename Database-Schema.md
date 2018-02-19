@@ -18,5 +18,6 @@ title | string | not null, indexed
 description | text | not null
 user_id | integer | not null, indexed
 activities | json | not null
+votes | json | 
 created_at | datetime | not null
 updated_at | datetime | not null
